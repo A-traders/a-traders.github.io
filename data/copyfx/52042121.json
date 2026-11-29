@@ -1,0 +1,238 @@
+{
+ "login": 52042121,
+ "source_id": "bbbc",
+ "raw": {
+  "ratingCard/getAccountStats": {
+   "success": true,
+   "error_code": 0,
+   "data": {
+    "login": 52042121,
+    "platform": "mt5",
+    "name": "XaurusQuant",
+    "avatar": "/files/avatar-cache/c0/1e/e6/c6e1bb76eb4eceb6e40ee0f5f1/286x233.jpg",
+    "strategy": "Xaurus MK7  BTCUSD",
+    "strategy_desc": "",
+    "profit_percent": 9.23,
+    "profit_usd": 9.23,
+    "dd_max": -1.75,
+    "balance_usd": 109.37,
+    "portfolio_usd": "$",
+    "subscriber_count": 2,
+    "min_equity_usd": 100,
+    "registration_time": "2026-11-21T09:34:46.000Z",
+    "deal_count": 47,
+    "leverage": 1000,
+    "offer": {
+     "scheme": 1,
+     "commission": {
+      "type": 1,
+      "rate": 30
+     },
+     "period": 1209600
+    }
+   }
+  },
+  "account/chart/balance_equity": {
+   "success": true,
+   "error_code": 0,
+   "data": {
+    "balance": [
+     [
+      "2026-11-21",
+      101.34
+     ],
+     [
+      "2026-11-22",
+      102.08
+     ],
+     [
+      "2026-11-23",
+      103.36
+     ],
+     [
+      "2026-11-24",
+      104.92
+     ],
+     [
+      "2026-11-25",
+      106.39
+     ],
+     [
+      "2026-11-26",
+      106.39
+     ],
+     [
+      "2026-11-27",
+      107.88
+     ],
+     [
+      "2026-11-28",
+      108.79
+     ],
+     [
+      "2026-11-29",
+      109.37
+     ]
+    ],
+    "equity": [
+     [
+      "2026-11-21",
+      101.24
+     ],
+     [
+      "2026-11-22",
+      101.46
+     ],
+     [
+      "2026-11-23",
+      103.36
+     ],
+     [
+      "2026-11-24",
+      104.52
+     ],
+     [
+      "2026-11-25",
+      106.39
+     ],
+     [
+      "2026-11-26",
+      106.42
+     ],
+     [
+      "2026-11-27",
+      107.88
+     ],
+     [
+      "2026-11-28",
+      108.66
+     ],
+     [
+      "2026-11-29",
+      109.23
+     ]
+    ]
+   }
+  },
+  "account/chart/profit_percent": {
+   "success": true,
+   "error_code": 0,
+   "data": [
+    [
+     "2026-11-21",
+     1.24
+    ],
+    [
+     "2026-11-22",
+     1.46
+    ],
+    [
+     "2026-11-23",
+     3.36
+    ],
+    [
+     "2026-11-24",
+     4.52
+    ],
+    [
+     "2026-11-25",
+     6.39
+    ],
+    [
+     "2026-11-26",
+     6.42
+    ],
+    [
+     "2026-11-27",
+     7.88
+    ],
+    [
+     "2026-11-28",
+     8.66
+    ],
+    [
+     "2026-11-29",
+     9.23
+    ]
+   ]
+  },
+  "account/chart/symbols": {
+   "success": true,
+   "error_code": 0,
+   "data": [
+    {
+     "symbol": "BTCUSD",
+     "count": 47
+    }
+   ]
+  },
+  "ratingCard/getOfferList": {
+   "success": true,
+   "error_code": 0,
+   "errno": 0,
+   "message": "ok",
+   "data": [
+    {
+     "id": 4295010420,
+     "scheme": 1,
+     "commission": {
+      "type": 1,
+      "rate": 30
+     },
+     "affiliate_program": false,
+     "affiliate_commission": 0,
+     "modified": "2026-11-21T09:39:12.928Z",
+     "status": 1,
+     "period": 1209600,
+     "duration": {
+      "from": "2026-11-21T09:39:12.928Z"
+     },
+     "is_tech": false,
+     "activated": "2026-11-21T09:39:12.928Z"
+    }
+   ]
+  },
+  "ratingCard/getDdMax": {
+   "success": true,
+   "error_code": 0,
+   "data": [
+    [
+     "2026-11-21",
+     -0.75
+    ],
+    [
+     "2026-11-22",
+     -1.75
+    ],
+    [
+     "2026-11-23",
+     -1.11
+    ],
+    [
+     "2026-11-24",
+     -1.19
+    ],
+    [
+     "2026-11-25",
+     -0.83
+    ],
+    [
+     "2026-11-26",
+     -0.82
+    ],
+    [
+     "2026-11-27",
+     -1.75
+    ],
+    [
+     "2026-11-28",
+     -0.48
+    ],
+    [
+     "2026-11-29",
+     -0.47
+    ]
+   ]
+  }
+ }
+}

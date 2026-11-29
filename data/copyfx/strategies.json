@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T11:08:02Z",
+ "fetched_at": "2026-11-29T11:20:27Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -97,6 +97,166 @@
    "deposited_usd": 0,
    "listed": true,
    "public_url": "https://roboforex.com/copy-trading/rating/bbbc/52021825/"
+  },
+  {
+   "login": 37408802,
+   "name": "XaurusQuant",
+   "strategy": "XAURUS MK7",
+   "strategy_desc": "This account was created to achieve a 1,000% return on the initial deposit.\nhttps://t.me/XaurusQuant",
+   "symbols": [
+    {
+     "symbol": "EURUSD",
+     "count": 459
+    }
+   ],
+   "profit_percent": 123.6,
+   "profit_usd": 24.73,
+   "dd_max": -69.87,
+   "balance_usd": 102.71,
+   "subscriber_count": 0,
+   "leverage": 2000,
+   "is_cent": null,
+   "account_type": null,
+   "platform": "mt5",
+   "min_equity_usd": 100.0,
+   "commission_rate": 30.0,
+   "payout_period_days": 14,
+   "registration_time": "2026-09-10T14:44:11.000Z",
+   "deal_count": 459,
+   "current_dd_pct": 0.0,
+   "nontrade_ops": [
+    {
+     "date": "2026-11-29",
+     "usd": 58.0
+    }
+   ],
+   "withdrawn_usd": 0,
+   "deposited_usd": 58.0,
+   "listed": true,
+   "public_url": "https://roboforex.com/copy-trading/rating/bbba/37408802/"
+  },
+  {
+   "login": 52021839,
+   "name": "XaurusQuant",
+   "strategy": "XAURUS MK7",
+   "strategy_desc": "This account was created to achieve a 1,000% return on the initial deposit.\nhttps://t.me/XaurusQuant",
+   "symbols": [
+    {
+     "symbol": "XAUUSD",
+     "count": 190
+    }
+   ],
+   "profit_percent": 97.34,
+   "profit_usd": 19.47,
+   "dd_max": -37.88,
+   "balance_usd": 101.47,
+   "subscriber_count": 0,
+   "leverage": 2000,
+   "is_cent": null,
+   "account_type": null,
+   "platform": "mt5",
+   "min_equity_usd": 100.0,
+   "commission_rate": 30.0,
+   "payout_period_days": 14,
+   "registration_time": "2026-10-10T15:18:03.000Z",
+   "deal_count": 190,
+   "current_dd_pct": 0.0,
+   "nontrade_ops": [
+    {
+     "date": "2026-11-29",
+     "usd": 62.0
+    }
+   ],
+   "withdrawn_usd": 0,
+   "deposited_usd": 62.0,
+   "listed": true,
+   "public_url": "https://roboforex.com/copy-trading/rating/bbbc/52021839/"
+  },
+  {
+   "login": 52042121,
+   "name": "XaurusQuant",
+   "strategy": "Xaurus MK7  BTCUSD",
+   "strategy_desc": "",
+   "symbols": [
+    {
+     "symbol": "BTCUSD",
+     "count": 47
+    }
+   ],
+   "profit_percent": 9.23,
+   "profit_usd": 9.23,
+   "dd_max": -1.75,
+   "balance_usd": 109.37,
+   "subscriber_count": 2,
+   "leverage": 1000,
+   "is_cent": null,
+   "account_type": null,
+   "platform": "mt5",
+   "min_equity_usd": 100.0,
+   "commission_rate": 30.0,
+   "payout_period_days": 14,
+   "registration_time": "2026-11-21T09:34:46.000Z",
+   "deal_count": 47,
+   "current_dd_pct": 0.13,
+   "nontrade_ops": [],
+   "withdrawn_usd": 0,
+   "deposited_usd": 0,
+   "listed": true,
+   "public_url": "https://roboforex.com/copy-trading/rating/bbbc/52042121/"
+  },
+  {
+   "login": 52045414,
+   "name": "XaurusQuant",
+   "strategy": "XAURUS MK7",
+   "strategy_desc": "This account was created to achieve a 1,000% return on the initial deposit. https://t.me/XaurusQuant",
+   "symbols": [],
+   "profit_percent": 0.0,
+   "profit_usd": 0.0,
+   "dd_max": 0.0,
+   "balance_usd": 100.0,
+   "subscriber_count": 0,
+   "leverage": 2000,
+   "is_cent": null,
+   "account_type": null,
+   "platform": "mt5",
+   "min_equity_usd": 100.0,
+   "commission_rate": 30.0,
+   "payout_period_days": 14,
+   "registration_time": "2026-11-27T15:28:53.000Z",
+   "deal_count": 0,
+   "current_dd_pct": 0.0,
+   "nontrade_ops": [],
+   "withdrawn_usd": 0,
+   "deposited_usd": 0,
+   "listed": true,
+   "public_url": "https://roboforex.com/copy-trading/rating/bbbc/52045414/"
+  },
+  {
+   "login": 52045418,
+   "name": "XaurusQuant",
+   "strategy": "XAURUS MK7",
+   "strategy_desc": "This account was created to achieve a 1,000% return on the initial deposit. https://t.me/XaurusQuant",
+   "symbols": [],
+   "profit_percent": 0.0,
+   "profit_usd": 0.0,
+   "dd_max": 0.0,
+   "balance_usd": 100.0,
+   "subscriber_count": 0,
+   "leverage": 2000,
+   "is_cent": null,
+   "account_type": null,
+   "platform": "mt5",
+   "min_equity_usd": 100.0,
+   "commission_rate": 30.0,
+   "payout_period_days": 7,
+   "registration_time": "2026-11-27T15:31:55.000Z",
+   "deal_count": 0,
+   "current_dd_pct": 0.0,
+   "nontrade_ops": [],
+   "withdrawn_usd": 0,
+   "deposited_usd": 0,
+   "listed": true,
+   "public_url": "https://roboforex.com/copy-trading/rating/bbbc/52045418/"
   }
  ]
 }

@@ -1,0 +1,137 @@
+{
+ "login": 52045418,
+ "source_id": "bbbc",
+ "raw": {
+  "ratingCard/getAccountStats": {
+   "success": true,
+   "error_code": 0,
+   "data": {
+    "login": 52045418,
+    "platform": "mt5",
+    "name": "XaurusQuant",
+    "avatar": "/files/avatar-cache/c0/1e/e6/c6e1bb76eb4eceb6e40ee0f5f1/286x233.jpg",
+    "strategy": "XAURUS MK7",
+    "strategy_desc": "This account was created to achieve a 1,000% return on the initial deposit. https://t.me/XaurusQuant",
+    "profit_percent": 0,
+    "profit_usd": 0,
+    "dd_max": 0,
+    "balance_usd": 100,
+    "portfolio_usd": "$",
+    "subscriber_count": 0,
+    "min_equity_usd": 100,
+    "registration_time": "2026-11-27T15:31:55.000Z",
+    "deal_count": 0,
+    "leverage": 2000,
+    "offer": {
+     "scheme": 1,
+     "commission": {
+      "type": 1,
+      "rate": 30
+     },
+     "period": 604800
+    }
+   }
+  },
+  "account/chart/balance_equity": {
+   "success": true,
+   "error_code": 0,
+   "data": {
+    "balance": [
+     [
+      "2026-11-27",
+      0
+     ],
+     [
+      "2026-11-28",
+      0
+     ],
+     [
+      "2026-11-29",
+      100
+     ]
+    ],
+    "equity": [
+     [
+      "2026-11-27",
+      0
+     ],
+     [
+      "2026-11-28",
+      0
+     ],
+     [
+      "2026-11-29",
+      100
+     ]
+    ]
+   }
+  },
+  "account/chart/profit_percent": {
+   "success": true,
+   "error_code": 0,
+   "data": [
+    [
+     "2026-11-27",
+     0
+    ],
+    [
+     "2026-11-28",
+     0
+    ],
+    [
+     "2026-11-29",
+     0
+    ]
+   ]
+  },
+  "account/chart/symbols": {
+   "success": true,
+   "error_code": 0,
+   "data": []
+  },
+  "ratingCard/getOfferList": {
+   "success": true,
+   "error_code": 0,
+   "errno": 0,
+   "message": "ok",
+   "data": [
+    {
+     "id": 4295011052,
+     "scheme": 1,
+     "commission": {
+      "type": 1,
+      "rate": 30
+     },
+     "affiliate_program": false,
+     "affiliate_commission": 0,
+     "modified": "2026-11-29T09:41:45.512Z",
+     "status": 1,
+     "period": 604800,
+     "duration": {
+      "from": "2026-11-29T09:41:45.511Z"
+     },
+     "is_tech": false,
+     "activated": "2026-11-29T09:41:45.511Z"
+    }
+   ]
+  },
+  "ratingCard/getDdMax": {
+   "success": true,
+   "error_code": 0,
+   "data": [
+    [
+     "2026-11-27",
+     0
+    ],
+    [
+     "2026-11-28",
+     0
+    ],
+    [
+     "2026-11-29",
+     0
+    ]
+   ]
+  }
+ }
+}
