@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T03:08:57Z",
+ "fetched_at": "2026-12-02T04:09:04Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -13,8 +13,8 @@
      "count": 1321
     }
    ],
-   "profit_percent": 147.23,
-   "profit_usd": 736.11,
+   "profit_percent": 126.48,
+   "profit_usd": 631.47,
    "dd_max": -47.86,
    "balance_usd": 1101.22,
    "subscriber_count": 0,
@@ -27,7 +27,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-06-30T13:48:38.000Z",
    "deal_count": 1321,
-   "current_dd_pct": 10.41,
+   "current_dd_pct": 17.93,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -77,8 +77,8 @@
      "count": 273
     }
    ],
-   "profit_percent": 99.76,
-   "profit_usd": 997.64,
+   "profit_percent": 96.18,
+   "profit_usd": 961.85,
    "dd_max": -15.84,
    "balance_usd": 1941.16,
    "subscriber_count": 10,
@@ -109,8 +109,8 @@
      "count": 478
     }
    ],
-   "profit_percent": 126.23,
-   "profit_usd": 25.94,
+   "profit_percent": 126.08,
+   "profit_usd": 25.87,
    "dd_max": -69.87,
    "balance_usd": 103.69,
    "subscriber_count": 0,
@@ -146,8 +146,8 @@
      "count": 204
     }
    ],
-   "profit_percent": 106.29,
-   "profit_usd": 24.07,
+   "profit_percent": 102.7,
+   "profit_usd": 22.22,
    "dd_max": -37.88,
    "balance_usd": 102.69,
    "subscriber_count": 0,
@@ -183,8 +183,8 @@
      "count": 67
     }
    ],
-   "profit_percent": 9.61,
-   "profit_usd": 9.61,
+   "profit_percent": 9.41,
+   "profit_usd": 9.41,
    "dd_max": -1.84,
    "balance_usd": 109.96,
    "subscriber_count": 2,
@@ -197,7 +197,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-11-21T09:34:46.000Z",
    "deal_count": 67,
-   "current_dd_pct": 2.02,
+   "current_dd_pct": 2.2,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -215,8 +215,8 @@
      "count": 15
     }
    ],
-   "profit_percent": 2.66,
-   "profit_usd": 2.66,
+   "profit_percent": 1.78,
+   "profit_usd": 1.78,
    "dd_max": -2.16,
    "balance_usd": 101.44,
    "subscriber_count": 0,
