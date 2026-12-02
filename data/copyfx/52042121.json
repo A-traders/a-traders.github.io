@@ -12,8 +12,8 @@
     "avatar": "/files/avatar-cache/c0/1e/e6/c6e1bb76eb4eceb6e40ee0f5f1/286x233.jpg",
     "strategy": "Xaurus MK7  BTCUSD",
     "strategy_desc": "",
-    "profit_percent": 8.31,
-    "profit_usd": 8.31,
+    "profit_percent": 9.38,
+    "profit_usd": 9.38,
     "dd_max": -1.96,
     "balance_usd": 109.96,
     "portfolio_usd": "$",
@@ -133,7 +133,7 @@
      ],
      [
       "2026-12-02",
-      108.31
+      109.38
      ]
     ]
    }
@@ -188,7 +188,7 @@
     ],
     [
      "2026-12-02",
-     8.31
+     9.38
     ]
    ]
   },
