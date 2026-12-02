@@ -12,8 +12,8 @@
     "avatar": "/files/avatar-cache/c0/1e/e6/c6e1bb76eb4eceb6e40ee0f5f1/286x233.jpg",
     "strategy": "XAURUS MK7",
     "strategy_desc": "This account was created to achieve a 1,000% return on the initial deposit. https://t.me/XaurusQuant",
-    "profit_percent": 0.27,
-    "profit_usd": 0.27,
+    "profit_percent": 0.31,
+    "profit_usd": 0.31,
     "dd_max": -0.24,
     "balance_usd": 100.28,
     "portfolio_usd": "$",
@@ -60,6 +60,10 @@
      [
       "2026-12-02",
       100.28
+     ],
+     [
+      "2026-12-03",
+      100.28
      ]
     ],
     "equity": [
@@ -85,7 +89,11 @@
      ],
      [
       "2026-12-02",
-      100.27
+      100.38
+     ],
+     [
+      "2026-12-03",
+      100.31
      ]
     ]
    }
@@ -116,7 +124,11 @@
     ],
     [
      "2026-12-02",
-     0.27
+     0.38
+    ],
+    [
+     "2026-12-03",
+     0.31
     ]
    ]
   },
@@ -183,6 +195,10 @@
     [
      "2026-12-02",
      -0.13
+    ],
+    [
+     "2026-12-03",
+     0
     ]
    ]
   }
