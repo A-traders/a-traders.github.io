@@ -12,15 +12,15 @@
     "avatar": "/files/avatar-cache/c0/1e/e6/c6e1bb76eb4eceb6e40ee0f5f1/286x233.jpg",
     "strategy": "XAURUS MK7",
     "strategy_desc": "This account was created to achieve a 1,000% return on the initial deposit.\nhttps://t.me/XaurusQuant",
-    "profit_percent": 99.61,
-    "profit_usd": 20.63,
+    "profit_percent": 96.42,
+    "profit_usd": 19,
     "dd_max": -37.88,
-    "balance_usd": 103.3,
+    "balance_usd": 101.74,
     "portfolio_usd": "$",
     "subscriber_count": 0,
     "min_equity_usd": 100,
     "registration_time": "2026-10-10T15:18:03.000Z",
-    "deal_count": 207,
+    "deal_count": 209,
     "leverage": 2000,
     "offer": {
      "scheme": 1,
@@ -195,7 +195,7 @@
      ],
      [
       "2026-12-02",
-      103.3
+      101.74
      ]
     ],
     "equity": [
@@ -357,7 +357,7 @@
      ],
      [
       "2026-12-02",
-      102.63
+      101
      ]
     ]
    }
@@ -524,7 +524,7 @@
     ],
     [
      "2026-12-02",
-     99.61
+     96.42
     ]
    ]
   },
@@ -534,7 +534,7 @@
    "data": [
     {
      "symbol": "XAUUSD",
-     "count": 207
+     "count": 209
     }
    ]
   },
@@ -726,7 +726,7 @@
     ],
     [
      "2026-12-02",
-     -1.21
+     -1.51
     ]
    ]
   }
