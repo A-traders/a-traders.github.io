@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T18:08:59Z",
+ "fetched_at": "2026-12-04T19:08:57Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -13,8 +13,8 @@
      "count": 1399
     }
    ],
-   "profit_percent": 204.8,
-   "profit_usd": 1026.34,
+   "profit_percent": 211.96,
+   "profit_usd": 1062.48,
    "dd_max": -47.86,
    "balance_usd": 1469.68,
    "subscriber_count": 0,
@@ -27,7 +27,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-06-30T13:48:38.000Z",
    "deal_count": 1399,
-   "current_dd_pct": 5.35,
+   "current_dd_pct": 3.13,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -77,8 +77,8 @@
      "count": 289
     }
    ],
-   "profit_percent": 120.68,
-   "profit_usd": 1206.86,
+   "profit_percent": 123.73,
+   "profit_usd": 1237.46,
    "dd_max": -15.84,
    "balance_usd": 2091.43,
    "subscriber_count": 11,
@@ -109,8 +109,8 @@
      "count": 496
     }
    ],
-   "profit_percent": -33.86,
-   "profit_usd": -47.65,
+   "profit_percent": -13.14,
+   "profit_usd": -38.12,
    "dd_max": -70.15,
    "balance_usd": 82.11,
    "subscriber_count": 1,
@@ -123,7 +123,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-09-10T14:44:11.000Z",
    "deal_count": 496,
-   "current_dd_pct": 70.68,
+   "current_dd_pct": 61.49,
    "nontrade_ops": [
     {
      "date": "2026-11-29",
@@ -146,8 +146,8 @@
      "count": 234
     }
    ],
-   "profit_percent": 115.98,
-   "profit_usd": 29.05,
+   "profit_percent": 118.14,
+   "profit_usd": 30.16,
    "dd_max": -37.88,
    "balance_usd": 108.8,
    "subscriber_count": 0,
@@ -215,8 +215,8 @@
      "count": 33
     }
    ],
-   "profit_percent": 8.16,
-   "profit_usd": 8.16,
+   "profit_percent": 8.72,
+   "profit_usd": 8.72,
    "dd_max": -2.41,
    "balance_usd": 105.1,
    "subscriber_count": 0,
@@ -247,8 +247,8 @@
      "count": 75
     }
    ],
-   "profit_percent": 0.63,
-   "profit_usd": 0.63,
+   "profit_percent": 0.9,
+   "profit_usd": 0.9,
    "dd_max": -0.75,
    "balance_usd": 100.06,
    "subscriber_count": 0,
