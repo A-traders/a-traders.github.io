@@ -12,15 +12,15 @@
     "avatar": "/files/avatar-cache/c0/1e/e6/c6e1bb76eb4eceb6e40ee0f5f1/286x233.jpg",
     "strategy": "Goal 100 percent",
     "strategy_desc": "The goal of this account is to achieve a 100% return. Once the target is reached, the account will be stopped.",
-    "profit_percent": 38.57,
-    "profit_usd": 192.85,
+    "profit_percent": 38.73,
+    "profit_usd": 193.63,
     "dd_max": -3.16,
-    "balance_usd": 695.38,
+    "balance_usd": 688.16,
     "portfolio_usd": "$",
     "subscriber_count": 0,
     "min_equity_usd": 500,
     "registration_time": "2026-09-08T08:06:44.000Z",
-    "deal_count": 143,
+    "deal_count": 145,
     "leverage": 500,
     "offer": {
      "scheme": 1,
@@ -211,7 +211,7 @@
      ],
      [
       "2026-12-05",
-      695.38
+      688.16
      ]
     ],
     "equity": [
@@ -389,7 +389,7 @@
      ],
      [
       "2026-12-05",
-      692.85
+      693.63
      ]
     ]
    }
@@ -572,7 +572,7 @@
     ],
     [
      "2026-12-05",
-     38.57
+     38.73
     ]
    ]
   },
@@ -582,7 +582,7 @@
    "data": [
     {
      "symbol": "BTCUSD",
-     "count": 143
+     "count": 145
     }
    ]
   },
