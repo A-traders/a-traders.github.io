@@ -12,15 +12,15 @@
     "avatar": "/files/avatar-cache/c0/1e/e6/c6e1bb76eb4eceb6e40ee0f5f1/286x233.jpg",
     "strategy": "Xaurus MK7  BTCUSD",
     "strategy_desc": "",
-    "profit_percent": 21.57,
-    "profit_usd": 21.57,
+    "profit_percent": 21.38,
+    "profit_usd": 21.38,
     "dd_max": -3.97,
-    "balance_usd": 125.2,
+    "balance_usd": 121.25,
     "portfolio_usd": "$",
     "subscriber_count": 2,
     "min_equity_usd": 100,
     "registration_time": "2026-11-21T09:34:46.000Z",
-    "deal_count": 125,
+    "deal_count": 127,
     "leverage": 1000,
     "offer": {
      "scheme": 1,
@@ -99,7 +99,7 @@
      ],
      [
       "2026-12-06",
-      125.2
+      121.25
      ]
     ],
     "equity": [
@@ -165,7 +165,7 @@
      ],
      [
       "2026-12-06",
-      121.57
+      121.38
      ]
     ]
    }
@@ -236,7 +236,7 @@
     ],
     [
      "2026-12-06",
-     21.57
+     21.38
     ]
    ]
   },
@@ -246,7 +246,7 @@
    "data": [
     {
      "symbol": "BTCUSD",
-     "count": 125
+     "count": 127
     }
    ]
   },
@@ -342,7 +342,7 @@
     ],
     [
      "2026-12-06",
-     -2.99
+     -3.15
     ]
    ]
   }
