@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T21:08:59Z",
+ "fetched_at": "2026-12-06T22:09:00Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -45,8 +45,8 @@
      "count": 158
     }
    ],
-   "profit_percent": 46.54,
-   "profit_usd": 232.69,
+   "profit_percent": 47.0,
+   "profit_usd": 235.02,
    "dd_max": -3.22,
    "balance_usd": 698.98,
    "subscriber_count": 0,
@@ -99,43 +99,6 @@
    "public_url": "https://roboforex.com/copy-trading/rating/bbbc/52021825/"
   },
   {
-   "login": 37408802,
-   "name": "XaurusQuant",
-   "strategy": "XAURUS MK7",
-   "strategy_desc": "This account was created to achieve a 1,000% return on the initial deposit.\nhttps://t.me/XaurusQuant",
-   "symbols": [
-    {
-     "symbol": "EURUSD",
-     "count": 496
-    }
-   ],
-   "profit_percent": -27.94,
-   "profit_usd": -44.93,
-   "dd_max": -70.15,
-   "balance_usd": 82.11,
-   "subscriber_count": 1,
-   "leverage": 2000,
-   "is_cent": null,
-   "account_type": null,
-   "platform": "mt5",
-   "min_equity_usd": 100.0,
-   "commission_rate": 30.0,
-   "payout_period_days": 14,
-   "registration_time": "2026-09-10T14:44:11.000Z",
-   "deal_count": 496,
-   "current_dd_pct": 68.05,
-   "nontrade_ops": [
-    {
-     "date": "2026-11-29",
-     "usd": 58.0
-    }
-   ],
-   "withdrawn_usd": 0,
-   "deposited_usd": 58.0,
-   "listed": true,
-   "public_url": "https://roboforex.com/copy-trading/rating/bbba/37408802/"
-  },
-  {
    "login": 52021839,
    "name": "XaurusQuant",
    "strategy": "XAURUS MK7",
@@ -183,8 +146,8 @@
      "count": 133
     }
    ],
-   "profit_percent": 25.81,
-   "profit_usd": 25.81,
+   "profit_percent": 25.42,
+   "profit_usd": 25.42,
    "dd_max": -3.97,
    "balance_usd": 126.68,
    "subscriber_count": 2,
@@ -197,7 +160,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-11-21T09:34:46.000Z",
    "deal_count": 133,
-   "current_dd_pct": 0.69,
+   "current_dd_pct": 0.99,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -247,8 +210,8 @@
      "count": 115
     }
    ],
-   "profit_percent": 2.45,
-   "profit_usd": 2.45,
+   "profit_percent": 2.37,
+   "profit_usd": 2.37,
    "dd_max": -0.75,
    "balance_usd": 102.51,
    "subscriber_count": 0,
@@ -261,7 +224,7 @@
    "payout_period_days": 7,
    "registration_time": "2026-11-27T15:31:55.000Z",
    "deal_count": 115,
-   "current_dd_pct": 0.06,
+   "current_dd_pct": 0.14,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
