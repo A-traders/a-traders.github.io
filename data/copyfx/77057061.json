@@ -12,8 +12,8 @@
     "avatar": "/files/avatar-cache/c0/1e/e6/c6e1bb76eb4eceb6e40ee0f5f1/286x233.jpg",
     "strategy": "Goal 100 percent",
     "strategy_desc": "The goal of this account is to achieve a 100% return. Once the target is reached, the account will be stopped.",
-    "profit_percent": 55.53,
-    "profit_usd": 277.66,
+    "profit_percent": 53.83,
+    "profit_usd": 269.16,
     "dd_max": -3.22,
     "balance_usd": 686.99,
     "portfolio_usd": "$",
@@ -405,7 +405,7 @@
      ],
      [
       "2026-12-07",
-      777.66
+      769.16
      ]
     ]
    }
@@ -596,7 +596,7 @@
     ],
     [
      "2026-12-07",
-     55.53
+     53.83
     ]
    ]
   },
