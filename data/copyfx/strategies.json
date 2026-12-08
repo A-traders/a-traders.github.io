@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T04:08:47Z",
+ "fetched_at": "2026-12-08T05:09:06Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -7,12 +7,7 @@
    "name": "XaurusQuant",
    "strategy": "XAURUS PRO AI",
    "strategy_desc": "This account was created to achieve a 1,000% return on the initial deposit. https://t.me/XaurusQuant",
-   "symbols": [
-    {
-     "symbol": "XAUUSD",
-     "count": 1400
-    }
-   ],
+   "symbols": [],
    "profit_percent": 221.42,
    "profit_usd": 1110.17,
    "dd_max": -47.86,
@@ -46,7 +41,7 @@
     }
    ],
    "profit_percent": 49.0,
-   "profit_usd": 245.01,
+   "profit_usd": 245.0,
    "dd_max": -3.22,
    "balance_usd": 676.16,
    "subscriber_count": 0,
@@ -109,8 +104,8 @@
      "count": 251
     }
    ],
-   "profit_percent": 99.15,
-   "profit_usd": 20.4,
+   "profit_percent": 96.26,
+   "profit_usd": 18.91,
    "dd_max": -37.88,
    "balance_usd": 102.12,
    "subscriber_count": 0,
@@ -123,7 +118,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-10-10T15:18:03.000Z",
    "deal_count": 251,
-   "current_dd_pct": 5.88,
+   "current_dd_pct": 7.25,
    "nontrade_ops": [
     {
      "date": "2026-11-29",
@@ -146,8 +141,8 @@
      "count": 145
     }
    ],
-   "profit_percent": 24.9,
-   "profit_usd": 24.9,
+   "profit_percent": 24.38,
+   "profit_usd": 24.38,
    "dd_max": -3.97,
    "balance_usd": 126.07,
    "subscriber_count": 2,
@@ -160,7 +155,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-11-21T09:34:46.000Z",
    "deal_count": 145,
-   "current_dd_pct": 2.93,
+   "current_dd_pct": 3.33,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -207,13 +202,13 @@
    "symbols": [
     {
      "symbol": "BTCUSD",
-     "count": 129
+     "count": 131
     }
    ],
-   "profit_percent": 2.75,
-   "profit_usd": 2.75,
+   "profit_percent": 2.51,
+   "profit_usd": 2.51,
    "dd_max": -0.75,
-   "balance_usd": 102.53,
+   "balance_usd": 102.58,
    "subscriber_count": 0,
    "leverage": 2000,
    "is_cent": null,
@@ -223,8 +218,8 @@
    "commission_rate": 30.0,
    "payout_period_days": 7,
    "registration_time": "2026-11-27T15:31:55.000Z",
-   "deal_count": 129,
-   "current_dd_pct": 0.0,
+   "deal_count": 131,
+   "current_dd_pct": 0.15,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
