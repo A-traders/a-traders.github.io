@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T17:08:40Z",
+ "fetched_at": "2026-12-11T18:08:47Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -13,8 +13,8 @@
      "count": 1427
     }
    ],
-   "profit_percent": 201.15,
-   "profit_usd": 1007.93,
+   "profit_percent": 204.17,
+   "profit_usd": 1023.2,
    "dd_max": -47.86,
    "balance_usd": 1526.04,
    "subscriber_count": 0,
@@ -27,7 +27,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-06-30T13:48:38.000Z",
    "deal_count": 1427,
-   "current_dd_pct": 6.64,
+   "current_dd_pct": 5.7,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -49,8 +49,8 @@
      "count": 2
     }
    ],
-   "profit_percent": 58.52,
-   "profit_usd": 292.59,
+   "profit_percent": 56.51,
+   "profit_usd": 282.57,
    "dd_max": -3.22,
    "balance_usd": 678.82,
    "subscriber_count": 0,
@@ -78,13 +78,13 @@
    "symbols": [
     {
      "symbol": "XAUUSD",
-     "count": 327
+     "count": 329
     }
    ],
-   "profit_percent": 142.17,
-   "profit_usd": 1421.83,
+   "profit_percent": 141.07,
+   "profit_usd": 1410.83,
    "dd_max": -15.84,
-   "balance_usd": 2473.98,
+   "balance_usd": 2410.48,
    "subscriber_count": 14,
    "leverage": 2000,
    "is_cent": null,
@@ -94,8 +94,8 @@
    "commission_rate": 30.0,
    "payout_period_days": 14,
    "registration_time": "2026-10-10T14:47:38.000Z",
-   "deal_count": 327,
-   "current_dd_pct": 2.1,
+   "deal_count": 329,
+   "current_dd_pct": 0.0,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -142,13 +142,13 @@
    "symbols": [
     {
      "symbol": "XAUUSD",
-     "count": 69
+     "count": 71
     }
    ],
-   "profit_percent": 14.83,
-   "profit_usd": 14.83,
+   "profit_percent": 14.59,
+   "profit_usd": 14.59,
    "dd_max": -3.16,
-   "balance_usd": 116.09,
+   "balance_usd": 114.55,
    "subscriber_count": 1,
    "leverage": 2000,
    "is_cent": null,
@@ -158,8 +158,8 @@
    "commission_rate": 30.0,
    "payout_period_days": 14,
    "registration_time": "2026-11-27T15:28:53.000Z",
-   "deal_count": 69,
-   "current_dd_pct": 1.09,
+   "deal_count": 71,
+   "current_dd_pct": 0.0,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -177,8 +177,8 @@
      "count": 187
     }
    ],
-   "profit_percent": 3.16,
-   "profit_usd": 3.16,
+   "profit_percent": 3.19,
+   "profit_usd": 3.19,
    "dd_max": -0.75,
    "balance_usd": 103.23,
    "subscriber_count": 0,
@@ -191,7 +191,7 @@
    "payout_period_days": 7,
    "registration_time": "2026-11-27T15:31:55.000Z",
    "deal_count": 187,
-   "current_dd_pct": 0.63,
+   "current_dd_pct": 0.6,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
