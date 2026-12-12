@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T23:08:37Z",
+ "fetched_at": "2026-12-12T00:08:52Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -18,7 +18,7 @@
    "dd_max": -47.86,
    "balance_usd": 1526.04,
    "subscriber_count": 0,
-   "leverage": 1000,
+   "leverage": 2000,
    "is_cent": null,
    "account_type": null,
    "platform": "mt5",
@@ -42,17 +42,17 @@
    "symbols": [
     {
      "symbol": "BTCUSD",
-     "count": 191
+     "count": 193
     },
     {
      "symbol": "GBPUSD",
      "count": 2
     }
    ],
-   "profit_percent": 62.05,
-   "profit_usd": 310.25,
+   "profit_percent": 42.68,
+   "profit_usd": 213.42,
    "dd_max": -3.22,
-   "balance_usd": 678.82,
+   "balance_usd": 723.98,
    "subscriber_count": 0,
    "leverage": 500,
    "is_cent": null,
@@ -62,8 +62,8 @@
    "commission_rate": 30.0,
    "payout_period_days": 14,
    "registration_time": "2026-09-08T08:06:44.000Z",
-   "deal_count": 193,
-   "current_dd_pct": 0.0,
+   "deal_count": 195,
+   "current_dd_pct": 1.46,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -86,7 +86,7 @@
    "dd_max": -15.84,
    "balance_usd": 2410.48,
    "subscriber_count": 14,
-   "leverage": 1000,
+   "leverage": 2000,
    "is_cent": null,
    "account_type": null,
    "platform": "mt5",
@@ -150,7 +150,7 @@
    "dd_max": -3.16,
    "balance_usd": 114.55,
    "subscriber_count": 1,
-   "leverage": 1000,
+   "leverage": 2000,
    "is_cent": null,
    "account_type": null,
    "platform": "mt5",
@@ -177,12 +177,12 @@
      "count": 191
     }
    ],
-   "profit_percent": 2.75,
-   "profit_usd": 2.75,
+   "profit_percent": 3.26,
+   "profit_usd": 3.26,
    "dd_max": -0.75,
    "balance_usd": 102.77,
    "subscriber_count": 0,
-   "leverage": 1000,
+   "leverage": 2000,
    "is_cent": null,
    "account_type": null,
    "platform": "mt5",
@@ -191,7 +191,7 @@
    "payout_period_days": 7,
    "registration_time": "2026-11-27T15:31:55.000Z",
    "deal_count": 191,
-   "current_dd_pct": 1.02,
+   "current_dd_pct": 0.53,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
