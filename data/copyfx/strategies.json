@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T18:08:43Z",
+ "fetched_at": "2026-12-12T19:08:34Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -42,17 +42,17 @@
    "symbols": [
     {
      "symbol": "BTCUSD",
-     "count": 193
+     "count": 195
     },
     {
      "symbol": "GBPUSD",
      "count": 2
     }
    ],
-   "profit_percent": 61.43,
-   "profit_usd": 307.16,
+   "profit_percent": 53.94,
+   "profit_usd": 269.68,
    "dd_max": -4.91,
-   "balance_usd": 723.98,
+   "balance_usd": 775.35,
    "subscriber_count": 0,
    "leverage": 500,
    "is_cent": null,
@@ -62,8 +62,8 @@
    "commission_rate": 30.0,
    "payout_period_days": 14,
    "registration_time": "2026-09-08T08:06:44.000Z",
-   "deal_count": 195,
-   "current_dd_pct": 0.0,
+   "deal_count": 197,
+   "current_dd_pct": 0.73,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -177,8 +177,8 @@
      "count": 205
     }
    ],
-   "profit_percent": 2.48,
-   "profit_usd": 2.48,
+   "profit_percent": 2.85,
+   "profit_usd": 2.85,
    "dd_max": -0.75,
    "balance_usd": 102.4,
    "subscriber_count": 0,
@@ -191,7 +191,7 @@
    "payout_period_days": 7,
    "registration_time": "2026-11-27T15:31:55.000Z",
    "deal_count": 205,
-   "current_dd_pct": 1.28,
+   "current_dd_pct": 0.92,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
