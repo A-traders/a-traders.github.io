@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T11:08:36Z",
+ "fetched_at": "2026-12-12T12:08:49Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -49,8 +49,8 @@
      "count": 2
     }
    ],
-   "profit_percent": 55.63,
-   "profit_usd": 278.16,
+   "profit_percent": 55.48,
+   "profit_usd": 277.38,
    "dd_max": -4.91,
    "balance_usd": 723.98,
    "subscriber_count": 0,
@@ -113,8 +113,8 @@
      "count": 175
     }
    ],
-   "profit_percent": 34.87,
-   "profit_usd": 34.86,
+   "profit_percent": 34.81,
+   "profit_usd": 34.81,
    "dd_max": -17.55,
    "balance_usd": 134.66,
    "subscriber_count": 2,
@@ -177,8 +177,8 @@
      "count": 199
     }
    ],
-   "profit_percent": 2.67,
-   "profit_usd": 2.67,
+   "profit_percent": 2.61,
+   "profit_usd": 2.61,
    "dd_max": -0.75,
    "balance_usd": 102.6,
    "subscriber_count": 0,
@@ -191,7 +191,7 @@
    "payout_period_days": 7,
    "registration_time": "2026-11-27T15:31:55.000Z",
    "deal_count": 199,
-   "current_dd_pct": 1.1,
+   "current_dd_pct": 1.16,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
