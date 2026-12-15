@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T16:08:24Z",
+ "fetched_at": "2026-12-15T17:08:25Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -13,8 +13,8 @@
      "count": 1431
     }
    ],
-   "profit_percent": 188.45,
-   "profit_usd": 943.9,
+   "profit_percent": 195.31,
+   "profit_usd": 978.51,
    "dd_max": -47.86,
    "balance_usd": 1482.41,
    "subscriber_count": 0,
@@ -27,7 +27,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-06-30T13:48:38.000Z",
    "deal_count": 1431,
-   "current_dd_pct": 10.58,
+   "current_dd_pct": 8.45,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -45,8 +45,8 @@
      "count": 339
     }
    ],
-   "profit_percent": 133.85,
-   "profit_usd": 1338.63,
+   "profit_percent": 130.8,
+   "profit_usd": 1308.13,
    "dd_max": -15.84,
    "balance_usd": 2403.18,
    "subscriber_count": 14,
@@ -59,7 +59,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-10-10T14:47:38.000Z",
    "deal_count": 339,
-   "current_dd_pct": 2.97,
+   "current_dd_pct": 4.24,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -77,8 +77,8 @@
      "count": 197
     }
    ],
-   "profit_percent": 36.37,
-   "profit_usd": 36.37,
+   "profit_percent": 36.53,
+   "profit_usd": 36.53,
    "dd_max": -17.55,
    "balance_usd": 138.14,
    "subscriber_count": 2,
@@ -91,7 +91,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-11-21T09:34:46.000Z",
    "deal_count": 197,
-   "current_dd_pct": 1.28,
+   "current_dd_pct": 1.17,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -109,8 +109,8 @@
      "count": 81
     }
    ],
-   "profit_percent": 13.5,
-   "profit_usd": 13.5,
+   "profit_percent": 12.8,
+   "profit_usd": 12.8,
    "dd_max": -3.16,
    "balance_usd": 115.0,
    "subscriber_count": 1,
@@ -123,7 +123,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-11-27T15:28:53.000Z",
    "deal_count": 81,
-   "current_dd_pct": 1.32,
+   "current_dd_pct": 1.93,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
