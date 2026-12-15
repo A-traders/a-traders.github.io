@@ -26,9 +26,11 @@
      gate прочитает куки и откроет site_xx.enc нужного языка, а после входа — сайт на нём.
      OG-теги — карточка ссылки в мессенджерах на языке ссылки; текст = hero главной макета этого языка.
      meta http-equiv="refresh" убран намеренно: краулер, следующий за refresh, взял бы карточку
-     со страницы входа вместо языковой. Без JS остаётся ссылка в <noscript>. */
+     со страницы входа вместо языковой. Без JS остаётся ссылка в <noscript>.
+     Строка запроса (метки utm_*) и раздел переносятся на сайт: без запроса хит Метрики уходил
+     с адреса без меток (15.12.2026). */
   document.cookie = "xlang=en;path=/;max-age=31536000;SameSite=Lax";
-  location.replace("../" + location.hash);
+  location.replace("../" + location.search + location.hash);
 </script>
 </head>
 <body><noscript><p><a href="../">XAURUS.PRO</a></p></noscript></body>
