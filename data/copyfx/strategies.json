@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T19:08:22Z",
+ "fetched_at": "2026-12-16T20:08:22Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -42,13 +42,13 @@
    "symbols": [
     {
      "symbol": "XAUUSD",
-     "count": 345
+     "count": 347
     }
    ],
-   "profit_percent": 155.97,
-   "profit_usd": 1559.85,
+   "profit_percent": 157.41,
+   "profit_usd": 1574.24,
    "dd_max": -15.84,
-   "balance_usd": 2595.0,
+   "balance_usd": 2551.7,
    "subscriber_count": 14,
    "leverage": 2000,
    "is_cent": null,
@@ -58,8 +58,8 @@
    "commission_rate": 30.0,
    "payout_period_days": 14,
    "registration_time": "2026-10-10T14:47:38.000Z",
-   "deal_count": 345,
-   "current_dd_pct": 1.35,
+   "deal_count": 347,
+   "current_dd_pct": 0.0,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -106,13 +106,13 @@
    "symbols": [
     {
      "symbol": "XAUUSD",
-     "count": 87
+     "count": 89
     }
    ],
-   "profit_percent": 19.15,
-   "profit_usd": 19.15,
+   "profit_percent": 19.48,
+   "profit_usd": 19.48,
    "dd_max": -3.16,
-   "balance_usd": 119.96,
+   "balance_usd": 118.96,
    "subscriber_count": 1,
    "leverage": 2000,
    "is_cent": null,
@@ -122,8 +122,8 @@
    "commission_rate": 30.0,
    "payout_period_days": 14,
    "registration_time": "2026-11-27T15:28:53.000Z",
-   "deal_count": 87,
-   "current_dd_pct": 0.68,
+   "deal_count": 89,
+   "current_dd_pct": 0.0,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -138,13 +138,13 @@
    "symbols": [
     {
      "symbol": "BTCUSD",
-     "count": 267
+     "count": 269
     }
    ],
-   "profit_percent": 5.34,
-   "profit_usd": 5.34,
+   "profit_percent": 5.44,
+   "profit_usd": 5.44,
    "dd_max": -0.75,
-   "balance_usd": 105.23,
+   "balance_usd": 105.44,
    "subscriber_count": 0,
    "leverage": 2000,
    "is_cent": null,
@@ -154,7 +154,7 @@
    "commission_rate": 30.0,
    "payout_period_days": 7,
    "registration_time": "2026-11-27T15:31:55.000Z",
-   "deal_count": 267,
+   "deal_count": 269,
    "current_dd_pct": 0.0,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
