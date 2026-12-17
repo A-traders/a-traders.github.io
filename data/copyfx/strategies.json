@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T08:08:27Z",
+ "fetched_at": "2026-12-17T09:08:33Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -77,8 +77,8 @@
      "count": 201
     }
    ],
-   "profit_percent": 38.77,
-   "profit_usd": 38.77,
+   "profit_percent": 38.64,
+   "profit_usd": 38.64,
    "dd_max": -17.55,
    "balance_usd": 138.91,
    "subscriber_count": 2,
@@ -91,7 +91,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-11-21T09:34:46.000Z",
    "deal_count": 201,
-   "current_dd_pct": 0.1,
+   "current_dd_pct": 0.19,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
