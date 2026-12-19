@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T23:08:34Z",
+ "fetched_at": "2026-12-19T00:08:25Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -18,7 +18,7 @@
    "dd_max": -47.86,
    "balance_usd": 1640.85,
    "subscriber_count": 0,
-   "leverage": 1000,
+   "leverage": 2000,
    "is_cent": null,
    "account_type": null,
    "platform": "mt5",
@@ -50,7 +50,7 @@
    "dd_max": -15.84,
    "balance_usd": 2629.17,
    "subscriber_count": 14,
-   "leverage": 1000,
+   "leverage": 2000,
    "is_cent": null,
    "account_type": null,
    "platform": "mt5",
@@ -77,8 +77,8 @@
      "count": 215
     }
    ],
-   "profit_percent": 38.24,
-   "profit_usd": 38.24,
+   "profit_percent": 38.63,
+   "profit_usd": 38.63,
    "dd_max": -17.55,
    "balance_usd": 138.73,
    "subscriber_count": 2,
@@ -91,7 +91,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-11-21T09:34:46.000Z",
    "deal_count": 215,
-   "current_dd_pct": 1.33,
+   "current_dd_pct": 1.06,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -114,7 +114,7 @@
    "dd_max": -3.16,
    "balance_usd": 121.48,
    "subscriber_count": 1,
-   "leverage": 1000,
+   "leverage": 2000,
    "is_cent": null,
    "account_type": null,
    "platform": "mt5",
@@ -141,12 +141,12 @@
      "count": 301
     }
    ],
-   "profit_percent": 5.75,
-   "profit_usd": 5.75,
+   "profit_percent": 5.81,
+   "profit_usd": 5.81,
    "dd_max": -0.75,
    "balance_usd": 105.81,
    "subscriber_count": 0,
-   "leverage": 1000,
+   "leverage": 2000,
    "is_cent": null,
    "account_type": null,
    "platform": "mt5",
@@ -155,7 +155,7 @@
    "payout_period_days": 7,
    "registration_time": "2026-11-27T15:31:55.000Z",
    "deal_count": 301,
-   "current_dd_pct": 0.06,
+   "current_dd_pct": 0.0,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
