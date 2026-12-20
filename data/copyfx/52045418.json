@@ -20,7 +20,7 @@
     "subscriber_count": 0,
     "min_equity_usd": 100,
     "registration_time": "2026-11-27T15:31:55.000Z",
-    "deal_count": 317,
+    "deal_count": 319,
     "leverage": 2000,
     "offer": {
      "scheme": 1,
@@ -342,7 +342,7 @@
    "data": [
     {
      "symbol": "BTCUSD",
-     "count": 317
+     "count": 319
     }
    ]
   },
@@ -470,7 +470,7 @@
     ],
     [
      "2026-12-20",
-     -0.01
+     -0.02
     ]
    ]
   }
