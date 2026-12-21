@@ -15,12 +15,12 @@
     "profit_percent": 6.91,
     "profit_usd": 6.91,
     "dd_max": -0.75,
-    "balance_usd": 106.89,
+    "balance_usd": 106.93,
     "portfolio_usd": "$",
     "subscriber_count": 0,
     "min_equity_usd": 100,
     "registration_time": "2026-11-27T15:31:55.000Z",
-    "deal_count": 337,
+    "deal_count": 339,
     "leverage": 2000,
     "offer": {
      "scheme": 1,
@@ -135,7 +135,7 @@
      ],
      [
       "2026-12-21",
-      106.89
+      106.93
      ]
     ],
     "equity": [
@@ -354,7 +354,7 @@
    "data": [
     {
      "symbol": "BTCUSD",
-     "count": 337
+     "count": 339
     }
    ]
   },
