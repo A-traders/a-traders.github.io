@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T23:08:29Z",
+ "fetched_at": "2026-12-22T00:08:30Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -45,8 +45,8 @@
      "count": 355
     }
    ],
-   "profit_percent": 169.97,
-   "profit_usd": 1699.83,
+   "profit_percent": 169.07,
+   "profit_usd": 1690.84,
    "dd_max": -15.84,
    "balance_usd": 2629.17,
    "subscriber_count": 14,
@@ -109,8 +109,8 @@
      "count": 97
     }
    ],
-   "profit_percent": 23.1,
-   "profit_usd": 23.1,
+   "profit_percent": 22.89,
+   "profit_usd": 22.89,
    "dd_max": -3.16,
    "balance_usd": 121.48,
    "subscriber_count": 1,
