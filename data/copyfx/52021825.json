@@ -12,15 +12,15 @@
     "avatar": "/files/avatar-cache/c0/1e/e6/c6e1bb76eb4eceb6e40ee0f5f1/286x233.jpg",
     "strategy": "XAURUS PRO AI",
     "strategy_desc": "This account was created to achieve a 1,000% return on the initial deposit.\nhttps://t.me/XaurusQuant",
-    "profit_percent": 169.79,
-    "profit_usd": 1698.09,
+    "profit_percent": 166.15,
+    "profit_usd": 1661.66,
     "dd_max": -15.84,
-    "balance_usd": 2744.31,
+    "balance_usd": 2665.2,
     "portfolio_usd": "$",
     "subscriber_count": 14,
     "min_equity_usd": 100,
     "registration_time": "2026-10-10T14:47:38.000Z",
-    "deal_count": 357,
+    "deal_count": 359,
     "leverage": 2000,
     "offer": {
      "scheme": 1,
@@ -279,7 +279,7 @@
      ],
      [
       "2026-12-23",
-      2744.31
+      2665.2
      ]
     ],
     "equity": [
@@ -525,7 +525,7 @@
      ],
      [
       "2026-12-23",
-      2698.28
+      2663.46
      ]
     ]
    }
@@ -776,7 +776,7 @@
     ],
     [
      "2026-12-23",
-     169.79
+     166.15
     ]
    ]
   },
@@ -786,7 +786,7 @@
    "data": [
     {
      "symbol": "XAUUSD",
-     "count": 357
+     "count": 359
     }
    ]
   },
@@ -1062,7 +1062,7 @@
     ],
     [
      "2026-12-23",
-     -1.86
+     -2.88
     ]
    ]
   }
