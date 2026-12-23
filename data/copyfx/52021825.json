@@ -12,8 +12,8 @@
     "avatar": "/files/avatar-cache/c0/1e/e6/c6e1bb76eb4eceb6e40ee0f5f1/286x233.jpg",
     "strategy": "XAURUS PRO AI",
     "strategy_desc": "This account was created to achieve a 1,000% return on the initial deposit.\nhttps://t.me/XaurusQuant",
-    "profit_percent": 171.5,
-    "profit_usd": 1715.19,
+    "profit_percent": 171.59,
+    "profit_usd": 1716.12,
     "dd_max": -15.84,
     "balance_usd": 2744.31,
     "portfolio_usd": "$",
@@ -525,7 +525,7 @@
      ],
      [
       "2026-12-23",
-      2715.37
+      2716.3
      ]
     ]
    }
@@ -776,7 +776,7 @@
     ],
     [
      "2026-12-23",
-     171.5
+     171.59
     ]
    ]
   },
@@ -1062,7 +1062,7 @@
     ],
     [
      "2026-12-23",
-     -1.35
+     -1.83
     ]
    ]
   }
