@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T07:08:31Z",
+ "fetched_at": "2026-12-23T08:08:32Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -42,14 +42,14 @@
    "symbols": [
     {
      "symbol": "XAUUSD",
-     "count": 359
+     "count": 361
     }
    ],
-   "profit_percent": 162.64,
-   "profit_usd": 1626.59,
+   "profit_percent": 155.61,
+   "profit_usd": 1556.23,
    "dd_max": -15.84,
-   "balance_usd": 2665.2,
-   "subscriber_count": 14,
+   "balance_usd": 2577.39,
+   "subscriber_count": 13,
    "leverage": 2000,
    "is_cent": null,
    "account_type": null,
@@ -58,8 +58,8 @@
    "commission_rate": 30.0,
    "payout_period_days": 14,
    "registration_time": "2026-10-10T14:47:38.000Z",
-   "deal_count": 359,
-   "current_dd_pct": 4.28,
+   "deal_count": 361,
+   "current_dd_pct": 6.85,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -106,13 +106,13 @@
    "symbols": [
     {
      "symbol": "XAUUSD",
-     "count": 101
+     "count": 103
     }
    ],
-   "profit_percent": 21.6,
-   "profit_usd": 21.6,
+   "profit_percent": 20.07,
+   "profit_usd": 20.07,
    "dd_max": -3.16,
-   "balance_usd": 122.41,
+   "balance_usd": 120.57,
    "subscriber_count": 1,
    "leverage": 2000,
    "is_cent": null,
@@ -122,8 +122,8 @@
    "commission_rate": 30.0,
    "payout_period_days": 14,
    "registration_time": "2026-11-27T15:28:53.000Z",
-   "deal_count": 101,
-   "current_dd_pct": 2.02,
+   "deal_count": 103,
+   "current_dd_pct": 3.26,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -141,8 +141,8 @@
      "count": 381
     }
    ],
-   "profit_percent": 7.62,
-   "profit_usd": 7.62,
+   "profit_percent": 7.63,
+   "profit_usd": 7.63,
    "dd_max": -0.75,
    "balance_usd": 107.62,
    "subscriber_count": 0,
@@ -155,7 +155,7 @@
    "payout_period_days": 7,
    "registration_time": "2026-11-27T15:31:55.000Z",
    "deal_count": 381,
-   "current_dd_pct": 0.02,
+   "current_dd_pct": 0.01,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
