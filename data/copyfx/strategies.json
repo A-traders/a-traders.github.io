@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T10:08:25Z",
+ "fetched_at": "2026-12-24T11:08:36Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -45,8 +45,8 @@
      "count": 365
     }
    ],
-   "profit_percent": 172.98,
-   "profit_usd": 1729.95,
+   "profit_percent": 169.29,
+   "profit_usd": 1693.09,
    "dd_max": -15.84,
    "balance_usd": 2429.72,
    "subscriber_count": 12,
@@ -59,7 +59,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-10-10T14:47:38.000Z",
    "deal_count": 365,
-   "current_dd_pct": 0.51,
+   "current_dd_pct": 1.86,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -109,8 +109,8 @@
      "count": 107
     }
    ],
-   "profit_percent": 23.69,
-   "profit_usd": 23.69,
+   "profit_percent": 22.91,
+   "profit_usd": 22.91,
    "dd_max": -3.16,
    "balance_usd": 117.29,
    "subscriber_count": 2,
@@ -123,7 +123,7 @@
    "payout_period_days": 14,
    "registration_time": "2026-11-27T15:28:53.000Z",
    "deal_count": 107,
-   "current_dd_pct": 0.34,
+   "current_dd_pct": 0.97,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -141,8 +141,8 @@
      "count": 401
     }
    ],
-   "profit_percent": 7.87,
-   "profit_usd": 7.87,
+   "profit_percent": 7.83,
+   "profit_usd": 7.83,
    "dd_max": -0.75,
    "balance_usd": 106.78,
    "subscriber_count": 0,
