@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T14:08:27Z",
+ "fetched_at": "2026-12-24T15:08:29Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -42,13 +42,13 @@
    "symbols": [
     {
      "symbol": "XAUUSD",
-     "count": 365
+     "count": 367
     }
    ],
-   "profit_percent": 163.66,
-   "profit_usd": 1636.74,
+   "profit_percent": 155.89,
+   "profit_usd": 1559.04,
    "dd_max": -15.84,
-   "balance_usd": 2429.72,
+   "balance_usd": 2625.29,
    "subscriber_count": 12,
    "leverage": 2000,
    "is_cent": null,
@@ -58,8 +58,8 @@
    "commission_rate": 30.0,
    "payout_period_days": 14,
    "registration_time": "2026-10-10T14:47:38.000Z",
-   "deal_count": 365,
-   "current_dd_pct": 3.91,
+   "deal_count": 367,
+   "current_dd_pct": 6.74,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -106,13 +106,13 @@
    "symbols": [
     {
      "symbol": "XAUUSD",
-     "count": 107
+     "count": 109
     }
    ],
-   "profit_percent": 21.72,
-   "profit_usd": 21.72,
+   "profit_percent": 20.1,
+   "profit_usd": 20.1,
    "dd_max": -3.16,
-   "balance_usd": 117.29,
+   "balance_usd": 121.49,
    "subscriber_count": 2,
    "leverage": 2000,
    "is_cent": null,
@@ -122,8 +122,8 @@
    "commission_rate": 30.0,
    "payout_period_days": 14,
    "registration_time": "2026-11-27T15:28:53.000Z",
-   "deal_count": 107,
-   "current_dd_pct": 1.93,
+   "deal_count": 109,
+   "current_dd_pct": 3.23,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
    "deposited_usd": 0,
@@ -138,13 +138,13 @@
    "symbols": [
     {
      "symbol": "BTCUSD",
-     "count": 401
+     "count": 404
     }
    ],
-   "profit_percent": 8.14,
-   "profit_usd": 8.14,
+   "profit_percent": 7.89,
+   "profit_usd": 7.89,
    "dd_max": -0.75,
-   "balance_usd": 106.78,
+   "balance_usd": 107.89,
    "subscriber_count": 0,
    "leverage": 2000,
    "is_cent": null,
@@ -154,7 +154,7 @@
    "commission_rate": 30.0,
    "payout_period_days": 7,
    "registration_time": "2026-11-27T15:31:55.000Z",
-   "deal_count": 401,
+   "deal_count": 404,
    "current_dd_pct": 0.0,
    "nontrade_ops": [],
    "withdrawn_usd": 0,
