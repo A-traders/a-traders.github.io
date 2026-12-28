@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T08:08:29Z",
+ "fetched_at": "2026-12-28T09:08:26Z",
  "source_id": "bbba",
  "strategies": [
   {
@@ -113,7 +113,7 @@
    "profit_usd": 24.74,
    "dd_max": -3.16,
    "balance_usd": 124.74,
-   "subscriber_count": 2,
+   "subscriber_count": 1,
    "leverage": 2000,
    "is_cent": null,
    "account_type": null,
